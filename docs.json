@@ -28,7 +28,14 @@
             "pages": [
               "introsmt1",
               {
-                "group": "HTML CSS JS",
+                "group": "STRTUKTUR WEB",
+                "pages": [
+                  "copywiting",
+                  "ui-ux"
+                ]
+              },
+              {
+                "group": "DASAR PEMPROGRAMAN WEB ( P 5-8)",
                 "pages": [
                   {
                     "group": "Pertemuan 1",
@@ -44,11 +51,10 @@
                       "tugas"
                     ]
                   }
-                ],
-                "hidden": true
+                ]
               },
               {
-                "group": "Database",
+                "group": "DATABASE ( P 9-16)",
                 "pages": [
                   "pengenalan-erd",
                   {
@@ -68,10 +74,18 @@
             "dropdown": "Semester 2",
             "pages": [
               {
-                "group": "Laravel",
+                "group": "SERVER-SIDE PROGRAMMING ( P 1-4)",
                 "pages": [
                   "untitled-page-4"
                 ]
+              },
+              {
+                "group": "BACKEND API (P 5- 10)",
+                "pages": []
+              },
+              {
+                "group": "FRONTEND (P 11-16)",
+                "pages": []
               }
             ],
             "icon": "2"
@@ -83,7 +97,7 @@
         "pages": [
           "untitled-page-3",
           {
-            "group": "HTML CSS JS",
+            "group": "PERANCANGAN DALAM WEB DEV ( P 1-8 )",
             "pages": [
               {
                 "group": "Pretemuan 1",
@@ -94,7 +108,7 @@
             ]
           },
           {
-            "group": "PHP",
+            "group": "FULL-STACK WEB DEV ( P 9-16 )",
             "pages": [
               {
                 "group": "Pertemuan 1",
