@@ -28,14 +28,14 @@
             "pages": [
               "introsmt1",
               {
-                "group": "STRTUKTUR WEB",
+                "group": "STRTUKTUR WEB ( P 1-4 )",
                 "pages": [
                   "copywiting",
                   "ui-ux"
                 ]
               },
               {
-                "group": "DASAR PEMPROGRAMAN WEB ( P 5-8)",
+                "group": "DASAR PEMPROGRAMAN WEB ( P 5-8 )",
                 "pages": [
                   {
                     "group": "Pertemuan 1",
@@ -73,18 +73,19 @@
           {
             "dropdown": "Semester 2",
             "pages": [
+              "intro-smt-2",
               {
-                "group": "SERVER-SIDE PROGRAMMING ( P 1-4)",
+                "group": "SERVER-SIDE PROGRAMMING ( P 1-4 )",
                 "pages": [
                   "untitled-page-4"
                 ]
               },
               {
-                "group": "BACKEND API (P 5- 10)",
+                "group": "BACKEND API ( P 5- 10 )",
                 "pages": []
               },
               {
-                "group": "FRONTEND (P 11-16)",
+                "group": "FRONTEND ( P 11-16 )",
                 "pages": []
               }
             ],
@@ -97,7 +98,7 @@
         "pages": [
           "untitled-page-3",
           {
-            "group": "PERANCANGAN DALAM WEB DEV ( P 1-8 )",
+            "group": "PERANCANGAN WEB DEV ( P 1-8 )",
             "pages": [
               {
                 "group": "Pretemuan 1",
