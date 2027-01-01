@@ -7,10 +7,6 @@
     "light": "#E8C1DE",
     "dark": "#692656"
   },
-  "favicon": {
-    "light": "/images/DNX.png",
-    "dark": "/images/dnx-white.svg"
-  },
   "navigation": {
     "tabs": [
       {
