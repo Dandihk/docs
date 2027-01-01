@@ -210,5 +210,9 @@
     "404": {
       "redirect": true
     }
+  },
+  "favicon": {
+    "light": "/images/DNX.png",
+    "dark": "/images/DNX.png"
   }
 }
