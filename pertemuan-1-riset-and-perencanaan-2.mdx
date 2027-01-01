@@ -12,11 +12,13 @@ title: "Pertemuan 2 - Menyusun Arsitektur Informasi (Sitemap)"
   </Card>
 
   <Card title="Prasyarat" icon="file-lines">
-    Dokumen One-Page WDD dari Pertemuan 1
+    Dokumen  WDD dari Pertemuan 1
   </Card>
 </CardGroup>
 
 ---
+
+[https://www.figma.com/resource-library/what-is-information-architecture/](https://www.figma.com/resource-library/what-is-information-architecture/)
 
 ## Tujuan Pembelajaran
 
@@ -51,9 +53,9 @@ Sebelum menggambar diagram, pahami 4 aturan dasar dalam menyusun menu navigasi (
 <table>
   <colgroup>
     <col width="186" />
-    <col width="286" />
+    <col width="251" />
     <col width="205" />
-    <col width="239" />
+    <col width="218" />
   </colgroup>
   <thead>
     <tr>
@@ -140,4 +142,70 @@ graph TD
   Menu --> Detail["2.3 Detail Produk"]
 
   Contact --> FormWA["4.1 Form / Tombol WhatsApp"]
+```
+
+---
+
+### 5. _User Flow_ (Alur Pengguna)
+
+Jika _Sitemap_ menjawab **"halaman apa saja yang ada?"**, maka _User Flow_ menjawab **"langkah demi langkah apa yang dilakukan pengguna untuk mencapai satu tujuan?"**.
+
+<table>
+  <colgroup>
+    <col width="104" />
+    <col width="124" />
+    <col width="271" />
+    <col width="272" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Simbol</th>
+      <th>Nama</th>
+      <th>Fungsi dalam Web</th>
+      <th>Contoh Isi Teks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Oval</td>
+      <td>Terminator</td>
+      <td>Titik awal masuk atau akhir tujuan selesai</td>
+      <td>Mulai (Buka Link) / Selesai (Order Terkirim)</td>
+    </tr>
+    <tr>
+      <td>Persegi Panjang</td>
+      <td>Process / Screen</td>
+      <td>Halaman yang dibuka atau aksi yang dilakukan</td>
+      <td>Halaman Menu / Klik "Pesan WA"</td>
+    </tr>
+    <tr>
+      <td>Belah Ketupat</td>
+      <td>Decision</td>
+      <td>Pertanyaan dengan pilihan Ya / Tidak</td>
+      <td>Sudah punya akun? / Tambah menu lain?</td>
+    </tr>
+    <tr>
+      <td>Panah</td>
+      <td>Connector</td>
+      <td>Arah perpindahan pengguna antar langkah</td>
+      <td>→ / ↓</td>
+    </tr>
+  </tbody>
+</table>
+
+- **Sitemap** = Peta lokasi (melihat semua ruangan di dalam rumah).
+- **User Flow** = Rute perjalanan (cara berjalan dari pintu depan → dapur → mengambil air minum).
+
+```mermaid
+flowchart TD
+  Start(["Start: Klik Link dari Instagram"]) --> Home["Buka Halaman Beranda"]
+  Home --> ClickMenu["Klik Tombol 'Lihat Menu'"]
+  ClickMenu --> ProductList["Halaman Daftar Produk"]
+  ProductList --> SelectItem["Pilih Salah Satu Kopi"]
+  SelectItem --> Detail["Halaman Detail Produk"]
+  Detail --> Decision{"Tambah menu lain?"}
+  Decision -- Ya --> ProductList
+  Decision -- Tidak --> OrderWA["Klik 'Pesan via WhatsApp'"]
+  OrderWA --> OpenWA["Otomatis Membuka Chat WA dengan Format Pesanan"]
+  OpenWA --> End(["End: Pesanan Masuk"])
 ```
