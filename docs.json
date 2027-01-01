@@ -100,12 +100,7 @@
           {
             "group": "PERANCANGAN WEB DEV ( P 1-8 )",
             "pages": [
-              {
-                "group": "Pretemuan 1",
-                "pages": [
-                  "untitled-page-2"
-                ]
-              }
+              "pertemuan-1-riset-and-perencanaan"
             ]
           },
           {
@@ -132,7 +127,19 @@
       {
         "tab": "XI ANIMASI",
         "pages": [
-          "untitled-page-5"
+          "untitled-page-5",
+          {
+            "group": "PRA PRODUKSI",
+            "pages": []
+          },
+          {
+            "group": "PRODUKSI",
+            "pages": []
+          },
+          {
+            "group": "PASCA PRODUKSI",
+            "pages": []
+          }
         ]
       },
       {
