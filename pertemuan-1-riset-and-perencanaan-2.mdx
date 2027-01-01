@@ -1,0 +1,143 @@
+---
+title: "Pertemuan 2 - Menyusun Arsitektur Informasi (Sitemap)"
+---
+
+<CardGroup cols={3}>
+  <Card title="Alokasi Waktu" icon="clock">
+    6 JP (270 Menit)
+  </Card>
+
+  <Card title="Output Utama" icon="diagram-project">
+    Diagram Sitemap & User Flow (PDF/PNG)
+  </Card>
+
+  <Card title="Prasyarat" icon="file-lines">
+    Dokumen One-Page WDD dari Pertemuan 1
+  </Card>
+</CardGroup>
+
+---
+
+## Tujuan Pembelajaran
+
+Setelah mengikuti pertemuan ini, siswa mampu:
+
+1. Menjelaskan konsep **Arsitektur Informasi (IA)** dan peranannya dalam kenyamanan pengguna (_User Experience_).
+2. Mengelompokkan kebutuhan konten menggunakan metode **Card Sorting**.
+3. Membuat **Sitemap** yang terstruktur dengan prinsip navigasi yang baik.
+4. Membuat **User Flow** yang logis menggunakan simbol standar hingga mencapai _Primary CTA_.
+5. Melakukan **validasi alur (_peer review_)** untuk menemukan kesalahan atau jalan buntu sebelum masuk ke tahap desain (_Wireframe_).
+
+---
+
+## A. Materi Inti (1,5 JP / 67,5 Menit)
+
+### 1. Apa Itu Arsitektur Informasi (_Information Architecture / IA_)?
+
+Bayangkan sebuah **supermarket besar**. Jika barang-barang diletakkan secara acak—sabun di sebelah roti, kabel listrik di sebelah buah—pembeli pasti bingung dan keluar tanpa membeli apa-apa.
+
+Di dalam website, **Arsitektur Informasi** adalah cara kita mengatur, mengelompokkan, dan memberi label pada halaman serta menu website agar pengunjung bisa menemukan informasi yang mereka cari **dengan cepat dan tanpa tersesat**.
+
+<Tip>
+  **Aturan 3 Klik (_3-Click Rule_):** Usahakan pengunjung bisa menemukan informasi penting apa pun (misalnya harga, lokasi, atau tombol pesan) dalam **maksimal 3 kali klik** sejak membuka Beranda.
+</Tip>
+
+---
+
+### 2. Prinsip Navigasi Website yang Baik
+
+Sebelum menggambar diagram, pahami 4 aturan dasar dalam menyusun menu navigasi (_Navbar_):
+
+<table>
+  <colgroup>
+    <col width="186" />
+    <col width="286" />
+    <col width="205" />
+    <col width="239" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Prinsip</th>
+      <th>Penjelasan</th>
+      <th>Contoh Baik</th>
+      <th>Contoh Buruk</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>**Jelas & Umum (_Clear Labeling_)**</td>
+      <td>Gunakan kata yang langsung dipahami orang awam.</td>
+      <td>_Produk, Tentang Kami, Kontak_</td>
+      <td>_Karya Mahakarya, Kisah Kami, Sapa Kami_</td>
+    </tr>
+    <tr>
+      <td>**Ringkas (Maks. 5–7 Menu)**</td>
+      <td>Terlalu banyak menu membuat _navbar_ penuh di layar HP dan membingungkan mata.</td>
+      <td>Beranda, Menu, Promo, Testimoni, Kontak</td>
+      <td>Beranda, Profil, Visi, Misi, Sejarah, Kopi, Teh, Snack, Galeri, FAQ, Kontak</td>
+    </tr>
+    <tr>
+      <td>**Konsisten**</td>
+      <td>Posisi dan urutan menu harus selalu sama di setiap halaman.</td>
+      <td>Navbar di atas, logo di kiri, tombol CTA di kanan</td>
+      <td>Menu pindah-pindah posisi di tiap halaman</td>
+    </tr>
+    <tr>
+      <td>**Prioritaskan CTA**</td>
+      <td>Tombol aksi utama (_Primary CTA_) harus paling menonjol di navigasi.</td>
+      <td>Tombol **"Pesan Sekarang"** berwarna kontras</td>
+      <td>Tombol pesan tersembunyi di bagian paling bawah (_footer_)</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+### 3. Mengenal _Card Sorting_ (Metode Pengelompokan Konten)
+
+Sebelum membuat _Sitemap_, kita tidak langsung menebak-nebak menu. Kita menggunakan teknik **Card Sorting**:
+
+<Steps>
+  <Step title="Daftar Semua Konten">
+    Ambil semua fitur dan informasi yang dibutuhkan dari bagian **MVP / Must-Have** di dokumen _One-Page WDD_.
+  </Step>
+  <Step title="Tulis di Kartu Terpisah">
+    Satu informasi ditulis di satu kartu (_sticky note_ fisik atau digital di FigJam).
+  </Step>
+  <Step title="Kelompokkan Kartu yang Sejenis">
+    Satukan kartu-kartu yang berkaitan ke dalam satu kelompok besar (misalnya: _Sejarah_, _Visi Misi_, dan _Jam Buka_ masuk ke kelompok **Tentang Kami**).
+  </Step>
+  <Step title="Beri Nama Menu Utama">
+    Beri label yang singkat dan jelas untuk setiap kelompok—itulah yang akan menjadi **Menu Utama** di _navbar_.
+  </Step>
+</Steps>
+
+---
+
+### 4. _Sitemap_ (Peta Situs)
+
+_Sitemap_ adalah diagram berbentuk pohon (_tree diagram_) yang menunjukkan **daftar halaman dan hierarki (tingkatan)** di dalam website.
+
+<Info>
+  **Fungsi Sitemap:** Membantu desainer dan programmer tahu **berapa banyak halaman** yang harus dibuat dan halaman mana yang menjadi induk (_parent_) atau cabang (_child_).
+</Info>
+
+**Contoh Sitemap — "Kopi Senja Nusantara":**
+
+```mermaid
+graph TD
+  Home["0. Beranda (Home)"]
+  Home --> About["1. Tentang Kami"]
+  Home --> Menu["2. Menu Produk"]
+  Home --> Gallery["3. Testimoni & Galeri"]
+  Home --> Contact["4. Kontak"]
+
+  About --> Story["1.1 Cerita Brand"]
+  About --> Location["1.2 Lokasi & Jam Buka"]
+
+  Menu --> Coffee["2.1 Kopi Susu"]
+  Menu --> NonCoffee["2.2 Non-Kopi"]
+  Menu --> Detail["2.3 Detail Produk"]
+
+  Contact --> FormWA["4.1 Form / Tombol WhatsApp"]
+```
