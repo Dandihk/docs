@@ -212,7 +212,7 @@
     }
   },
   "favicon": {
-    "light": "/images/DNX.png",
+    "light": "/images/DNX_white.png",
     "dark": "/images/DNX_white.png"
   }
 }
