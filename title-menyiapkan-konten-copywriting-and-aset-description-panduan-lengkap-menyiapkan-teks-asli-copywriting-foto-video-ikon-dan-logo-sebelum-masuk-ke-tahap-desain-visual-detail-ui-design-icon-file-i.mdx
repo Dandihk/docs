@@ -1,0 +1,181 @@
+---
+title: "Pertemuan 4 - Menyiapkan Konten (Copywriting & Aset)"
+description: "Panduan lengkap menyiapkan teks asli (copywriting), foto, video, ikon, dan logo sebelum masuk ke tahap desain visual detail (UI Design)."
+---
+
+<CardGroup cols={3}>
+  <Card title="Alokasi Waktu" icon="clock">
+    6 JP (270 Menit)
+  </Card>
+
+  <Card title="Output Utama" icon="folder-open">
+    Dokumen Copywriting & Folder Aset Siap Pakai
+  </Card>
+
+  <Card title="Prasyarat" icon="desktop">
+    Wireframe Responsif & One-Page WDD
+  </Card>
+</CardGroup>
+
+---
+
+## Tujuan Pembelajaran
+
+Setelah mengikuti pertemuan ini, siswa mampu:
+
+1. Menjelaskan mengapa menggunakan **konten asli** jauh lebih efektif dibandingkan teks contoh (_lorem ipsum_).
+2. Menulis teks website (**copywriting**) yang singkat, jelas, dan persuasif sesuai target audiens.
+3. Mengumpulkan dan menyiapkan **aset visual** (foto, video, ikon, dan logo) yang relevan dan bebas hak cipta.
+4. Mengoptimasi ukuran file aset agar website tetap ringan dan cepat saat dibuka.
+5. Mengorganisasi seluruh teks dan aset ke dalam struktur folder yang rapi sebelum masuk ke tahap _UI Design_ di Figma.
+
+---
+
+## A. Materi Inti (1,5 JP / 67,5 Menit)
+
+### 1. Mengapa Harus Menyiapkan Konten Asli Sebelum Desain?
+
+Banyak desainer pemula mendesain halaman website dengan teks palsu (_lorem ipsum_) dan kotak abu-abu. Masalahnya muncul saat teks asli dimasukkan:
+
+- Judul ternyata **terlalu panjang** sehingga merusak tata letak (_layout_).
+- Ukuran foto asli ternyata **tidak sesuai rasio** kotak di desain (misalnya foto _portrait_ dipaksa masuk ke kotak _landscape_).
+- Ruang kosong (_white space_) jadi berantakan dan desain harus dirombak ulang.
+
+<Tip>
+  **Prinsip Content-First:** Rancang desain untuk **membungkus konten**, bukan memaksa konten agar muat ke dalam desain.
+</Tip>
+
+### 2. Dasar _Copywriting_ untuk Website
+
+Pengunjung website jarang membaca kata per kata—mereka **memindai (_scanning_)** halaman dengan cepat. Karena itu, gunakan prinsip _copywriting_ web yang efektif:
+
+| Bagian Website | Fungsi Teks | Tips Penulisan |
+| :-- | :-- | :-- |
+| **Headline (Judul Utama)** | Menarik perhatian dalam 3 detik pertama | Singkat (maks. 6–10 kata), langsung jelaskan manfaat utama. |
+| **Sub-headline** | Memperjelas _headline_ | 1–2 kalimat singkat tentang siapa targetnya dan apa keunggulannya. |
+| **Body Text (Isi)** | Menjelaskan detail produk/layanan | Gunakan paragraf pendek (2–3 baris), _bullet points_, dan bahasa sehari-hari yang ramah. |
+| **Tombol Aksi (CTA)** | Mengajak pengunjung bertindak | Gunakan kata kerja spesifik (contoh: _"Pesan Sekarang"_ lebih baik dari _"Klik di Sini"_). |
+
+### 3. Mengenal Jenis Aset Visual Website
+
+Selain teks, siapkan 4 jenis aset pendukung berikut:
+
+- **Foto & Gambar:** Gunakan foto asli produk/kegiatan jika ada. Jika memakai stok foto gratis, pastikan bebas hak cipta dan memiliki pencahayaan yang senada.
+- **Video (Opsional):** Jika website butuh video latar atau profil, usahakan durasi singkat, resolusi cukup (720p/1080p), dan ukuran file ringan.
+- **Ikon:** Gunakan **satu gaya ikon yang konsisten** di seluruh website (semua garis/_outline_ atau semua penuh/_solid_).
+- **Logo:** Siapkan logo dalam format transparan (`.png`) atau vektor (`.svg`) agar tidak pecah saat diperbesar.
+
+### 4. Optimasi Aset & Struktur Folder
+
+Jangan menyimpan file dengan nama acak seperti `IMG_20270101_WA0012.jpg`. Gunakan penamaan dan struktur folder yang rapi agar mudah dipakai di **Figma** maupun **VS Code**:
+
+```text
+aset-proyek/
+├── copywriting/
+│   └── teks-website.docx  (atau Google Docs)
+├── logo/
+│   ├── logo-utama.svg
+│   └── favicon.png
+├── images/
+│   ├── hero-banner.webp
+│   ├── produk-kopi-susu.webp
+│   └── tentang-kami.jpg
+└── icons/
+    ├── icon-wa.svg
+    └── icon-lokasi.svg
+```
+
+<Note>
+  **Tips Performa:** Kompres ukuran foto agar tidak terlalu berat (idealnya di bawah `200 KB` – `500 KB` per foto) dengan format modern seperti **WebP** atau **JPG** yang sudah dikompresi.
+</Note>
+
+---
+
+## B. Langkah Praktik: Menyiapkan Konten & Aset (4,5 JP / 202,5 Menit)
+
+<Steps>
+  <Step title="Menulis Teks Asli / Copywriting (112,5 menit / 2,5 JP)">
+    Buka _Wireframe_ dari pertemuan sebelumnya dan **Google Docs / Word**. Tulis seluruh teks asli untuk setiap bagian halaman (Beranda, Tentang, Produk/Layanan, Testimoni, dan Kontak). Pastikan tidak ada lagi teks _lorem ipsum_.
+  </Step>
+  <Step title={"Mengumpulkan Foto, Video, Ikon & Logo (45 menit / 1 JP)"}>
+    Kumpulkan seluruh aset visual sesuai daftar kebutuhan di _Wireframe_:
+
+    - Ambil foto produk sendiri atau cari referensi bebas hak cipta.
+    - Pilih 1 set ikon dengan gaya yang seragam.
+    - Siapkan file logo utama (latar transparan).
+  </Step>
+  <Step title={"Optimasi Ukuran & Penamaan File (30 menit / 0,6 JP)"}>
+    Ganti nama semua file menggunakan huruf kecil tanpa spasi (gunakan tanda strip `-`), lalu kompres ukuran foto agar ringan saat dimuat di website.
+  </Step>
+  <Step title="Merapikan Folder Aset (15 menit / 0,3 JP)">
+    Susun dokumen teks dan seluruh file gambar/ikon/logo ke dalam struktur folder proyek agar siap ditarik ke **Figma** pada tahap **UI Design**.
+  </Step>
+</Steps>
+
+---
+
+## C. Checklist & Kesalahan Umum
+
+<AccordionGroup>
+  <Accordion title="1. Masih Memakai Teks Lorem Ipsum">
+    Jangan menunda menulis teks sampai website selesai di-coding. Teks asli menentukan tinggi kotak, ukuran font, dan kerapian _layout_.
+  </Accordion>
+
+  <Accordion title={"2. Gaya Ikon & Foto Tidak Seragam"}>
+    Hindari mencampur ikon 3D warna-warni dengan ikon garis hitam-putih dalam satu halaman. Pilih satu gaya agar website terlihat profesional.
+  </Accordion>
+
+  <Accordion title="3. Checklist Sebelum Selesai">
+    - [ ] Seluruh halaman sudah memiliki teks asli (_headline, sub-headline, deskripsi, CTA_).
+    - [ ] Tidak ada lagi teks contoh (_lorem ipsum_).
+    - [ ] Foto sudah jelas/tidak pecah dan sesuai dengan rasio kotak di _wireframe_.
+    - [ ] Logo tersedia dalam format transparan (`.png` / `.svg`).
+    - [ ] Semua file sudah diberi nama rapi (tanpa spasi) dan dikelompokkan dalam folder.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## D. Rubrik Penilaian
+
+<table>
+  <colgroup>
+    <col width="189" />
+    <col width="72" />
+    <col width="207" />
+    <col width="215" />
+    <col width="240" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Kriteria</th>
+      <th>Bobot</th>
+      <th>Sangat Baik (85–100)</th>
+      <th>Cukup (70–84)</th>
+      <th>Perlu Bimbingan (\<70)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>\*\*Kualitas & Kelengkapan \*Copywriting\*\*\*</td>
+      <td>40%</td>
+      <td>Teks asli lengkap untuk semua halaman, singkat, persuasif, CTA jelas, dan sesuai \*tone of voice\*.</td>
+      <td>Teks cukup lengkap namun beberapa bagian masih terlalu panjang atau kaku.</td>
+      <td>Masih memakai \*lorem ipsum\* atau teks tidak sesuai dengan isi \*wireframe\*.</td>
+    </tr>
+    <tr>
+      <td>\*\*Kualitas & Konsistensi Aset Visual\*\*</td>
+      <td>35%</td>
+      <td>Foto tajam, relevan, bebas \*watermark\*, ikon satu gaya, dan logo transparan.</td>
+      <td>Sebagian besar aset sesuai, namun ada 1–2 ikon/foto yang kurang seragam.</td>
+      <td>Foto pecah, mengandung \*watermark\*, atau gaya ikon tidak konsisten.</td>
+    </tr>
+    <tr>
+      <td>\*\*Kerapian Struktur Folder & Optimasi\*\*</td>
+      <td>25%</td>
+      <td>Penamaan file rapi (tanpa spasi), terkelompok dalam folder, dan ukuran foto sudah dikompresi.</td>
+      <td>Folder sudah terpisah namun nama file masih acak atau ukuran foto terlalu besar.</td>
+      <td>Semua file bercampur jadi satu tanpa folder dan penamaan tidak teratur.</td>
+    </tr>
+  </tbody>
+</table>
